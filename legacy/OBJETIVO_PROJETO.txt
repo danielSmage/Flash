@@ -1,0 +1,32 @@
+================================================================================
+OBJETIVO DO SISTEMA: METRÔNOMO DINÂMICO OTIMIZADO
+================================================================================
+
+O principal objetivo deste programa é criar um ambiente de treino "Adaptive 
+Learning" (Aprendizado Adaptativo) para o Aimlabs, focando em dois pilares:
+
+1. EVOLUÇÃO RÍTMICA CONSTANTE:
+   O sistema remove a necessidade de o usuário parar o treino para ajustar a 
+   velocidade (BPM) do metrônomo. Ele cria um ciclo de feedback em tempo real:
+   - Se sua precisão é PERFEITA (100%): O desafio aumenta (BPM +5), forçando 
+     seus limites de velocidade.
+   - Se sua precisão CAI (< 97%): O ritmo desacelera (BPM -3), permitindo que 
+     você recupere a memória muscular e a técnica correta antes de acelerar de novo.
+
+2. PERFORMANCE EXTREMA (MOUSE 4000Hz):
+   Diferente de outros softwares de automação, este script foi projetado para:
+   - ZERO IMPACTO NO FPS: O processamento pesado (OCR) é desativado durante a 
+     gameplay ativa.
+   - LATÊNCIA ZERO: O polling rate de 4000Hz do seu mouse exige que a CPU esteja 
+     livre. O uso de threads isoladas e capturas de tela inteligentes (ROI) 
+     garante que o mouse não sofra "stuttering" ou quedas de frames.
+
+3. ANÁLISE DE DADOS:
+   Ao registrar cada rodada no "historico_treino.csv", o objetivo secundário é 
+   gerar uma base de dados para que você possa analisar em quais faixas de BPM 
+   sua precisão começa a falhar, permitindo um treino mais científico.
+
+EM RESUMO: O objetivo é transformar o Aimlabs em um treino fluido, onde o 
+software "entende" seu nível de cansaço ou habilidade no dia e ajusta a 
+dificuldade automaticamente para você.
+================================================================================

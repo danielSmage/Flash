@@ -1,0 +1,50 @@
+================================================================================
+ MANUAL DO USUÁRIO: AUTOMAÇÃO AIMLABS + METRÔNOMO (À PROVA DE IDIOTAS) 
+================================================================================
+
+Este script foi feito para você focar no treino e esquecer a tecnologia. 
+Ele toca um metrônomo, lê sua precisão e aumenta/diminui a velocidade sozinho.
+
+--- 1. COMO PREPARAR TUDO (SÓ UMA VEZ) ---
+
+1. Instale o Python (se já não tiver).
+2. No seu terminal/CMD, cole isso e dê Enter:
+   pip install pygame opencv-python pytesseract mss numpy pynput
+3. Verifique se o Tesseract OCR está instalado em:
+   E:\Arquivos e Programas\TesseractOCR\tesseract.exe
+
+--- 2. COMO EXECUTAR (O PASSO A PASSO) ---
+
+1. Abra o Terminal/PowerShell na pasta do projeto.
+2. Digite o comando e dê Enter:
+   python automacao_aimlabs.py
+3. CALIBRAÇÃO (Importante!):
+   - O script vai pedir para você mexer o mouse rápido. MEXA EM CÍRCULOS por 1 segundo.
+   - Ele vai perguntar o seu DPI. Digite (ex: 800) e dê Enter.
+4. O som do Metrônomo vai começar a tocar.
+
+--- 3. COMO USAR NO AIMLABS ---
+
+1. Abra o Aimlabs em modo "Janela sem Bordas" (Borderless Window).
+2. Escolha sua tarefa (ex: Gridshot) e jogue seguindo o ritmo do som.
+3. QUANDO ACABAR A RODADA:
+   - Fique PARADO na tela de resultados (onde mostra Score e Accuracy).
+   - Não mexa o mouse por 2 SEGUNDOS.
+   - O script vai ler a tela sozinho, ajustar o BPM e salvar o resultado no Obsidian.
+   - Se você tirou 100% de Accuracy, o som fica mais rápido (+5 BPM).
+   - Se tirou menos de 97%, o som fica mais lento (-3 BPM).
+
+--- 4. COMO PARAR O SCRIPT ---
+
+1. Vá até a janela do Terminal/CMD onde o script está rodando.
+2. Segure a tecla [ CTRL ] e aperte a tecla [ C ].
+3. O som vai parar e o programa será encerrado.
+
+--- 5. ONDE ESTÃO MEUS RESULTADOS? ---
+
+- Os logs automáticos ficam salvos no seu Obsidian em:
+  E:\ProgramasJogos\BPMValorant\Treinos_Aimlabs\treino_diario.md
+
+--- DICA DE OURO ---
+Se o script não estiver lendo sua pontuação, verifique se a janela do Aimlabs está centralizada e se você realmente parou de mexer o mouse por 2 segundos na tela final.
+================================================================================

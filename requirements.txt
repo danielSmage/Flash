@@ -1,0 +1,8 @@
+numpy
+opencv-python
+mss
+pytesseract
+pygame
+customtkinter
+keyboard
+Pillow
